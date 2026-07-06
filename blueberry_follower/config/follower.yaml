@@ -1,0 +1,19 @@
+blueberry_follower_node:
+  ros__parameters:
+    image_topic: /camera/image_raw
+    scan_topic: /scan
+    cmd_vel_topic: /cmd_vel
+    model_path: weights/best.pt
+    target_class_name: blueberry_ripe
+    confidence_threshold: 0.45
+    desired_distance: 0.8
+    stop_distance: 0.45
+    front_angle_deg: 30.0
+    sensor_timeout: 1.0
+    max_linear_speed: 0.18
+    max_angular_speed: 0.6
+    angular_gain: 1.2
+    center_deadband: 0.08
+    inference_imgsz: 1280
+    device: cpu
+    control_rate_hz: 10.0
